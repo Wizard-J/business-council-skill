@@ -1,0 +1,4 @@
+interface:
+  display_name: "商业决策委员会"
+  short_description: "召集互补商业专家，独立研判、交叉质询并形成行动方案"
+  default_prompt: "使用 $business-council 召集商业决策委员会，从相互独立的专家视角评估这项决策并形成行动方案。"
